@@ -1,4 +1,4 @@
-CREATE SEQUENCE id_seq START WITH 100000 INCREMENT BY 10;
+CREATE SEQUENCE emp_seq START WITH 100000 INCREMENT BY 10;
 CREATE TABLE employees (
     employee_id INT PRIMARY KEY DEFAULT (NEXT VALUE FOR id_seq),
     first_name VARCHAR(50) NOT NULL,
@@ -10,8 +10,6 @@ CREATE TABLE employees (
     hire_date DATE NOT NULL,
     salary DECIMAL(10,2) NOT NULL,
     employee_status VARCHAR(50) NOT NULL,
-    FOREIGN KEY (job_id) REFERENCES jobs(job_id),
-    FOREIGN KEY (department_id) REFERENCES departments(department_id)
+    CONSTRAINT fk_employees_jobs FOREIGN KEY (job_id) REFERENCES jobs(job_id),
+    CONSTRAINT fk_employees_departments FOREIGN KEY (department_id) REFERENCES departments(department_id)
 );
-
-/*Edited By Emil*/

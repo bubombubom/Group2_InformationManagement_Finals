@@ -5,4 +5,3 @@ CREATE TABLE jobs (
     max_salary DECIMAL(10,2) NOT NULL
 );
 
-/*Edited By Emil*/

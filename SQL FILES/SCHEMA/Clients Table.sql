@@ -9,5 +9,3 @@ CREATE TABLE clients (
     notes VARCHAR(255),
     date_registered DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
-
-/*Benjamin*/

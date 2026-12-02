@@ -6,4 +6,3 @@ CREATE TABLE services (
     base_price DECIMAL(8,2) NOT NULL
 );
 
-/*Tair*/
