@@ -1,6 +1,5 @@
-CREATE SEQUENCE dep_seq START WITH 10 INCREMENT BY 10;
 CREATE TABLE departments (
-department_id VARCHAR(10) PRIMARY KEY DEFAULT CONCAT('DEP', '-', LPAD(NEXT VALUE FOR dep_seq, 4, 0)),
+department_id VARCHAR(10) PRIMARY KEY,
 department_name VARCHAR(40) NOT NULL UNIQUE
 );
 
