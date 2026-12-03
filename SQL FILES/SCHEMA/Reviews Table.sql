@@ -1,6 +1,8 @@
+CREATE SEQUENCE rev_seq START WITH 700000 INCREMENT BY 10;
 CREATE TABLE reviews (
-  review_id UUID PRIMARY KEY DEFAULT UUID_v7(),
-  appointment_id UUID NOT NULL UNIQUE,
+  review_id VARCHAR(15) PRIMARY KEY DEFAULT (CONCAT('REV', '-', (NEXT VALUE FOR rev_seq))),
+  review_uuid UUID DEFAULT UUID_v7(),
+  appointment_id VARCHAR(15) NOT NULL UNIQUE,
   rating INT NOT NULL,
   comment VARCHAR(255),
   review_date DATE NOT NULL DEFAULT (CURDATE()),
