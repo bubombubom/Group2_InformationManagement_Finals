@@ -1,8 +1,8 @@
 CREATE TABLE appointments (
     appointment_id UUID PRIMARY KEY DEFAULT UUID_v7(),
-    client_id INT NOT NULL,
-    employee_id INT NOT NULL,
-    service_id INT NOT NULL,
+    client_id UUID NOT NULL,
+    employee_id VARCHAR(15) NOT NULL,
+    service_id UUID NOT NULL,
     appointment_date DATE NOT NULL,
     appointment_time TIME NOT NULL,
     status VARCHAR(20) NOT NULL,
