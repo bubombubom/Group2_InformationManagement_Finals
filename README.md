@@ -1,10 +1,13 @@
 Project Title:
+-
 - Salon Management Database System
 
 Project Description:
+-
 - A MariaDB database for a beauty salon. It stores departments, job roles, employees, clients, services, appointments, invoices, and client reviews. It supports day-to-day salon work such as booking appointments, billing clients, and collecting feedback, and it uses role-based user accounts so each staff member can only see and change the data their job needs.
 
 Objectives:
+-
 - Organize salon records (staff, clients, services) in one consistent database
 - Track appointments between clients, employees, and services
 - Record one invoice and one review per appointment
@@ -13,6 +16,7 @@ Objectives:
 - Answer business questions (revenue, bookings, ratings) with SQL queries
 
 Database Features:
+-
 - Readable auto-generated IDs using sequences (e.g. DEP-200000, EMP-100000, CLI-400000, APT-600000)
 UUID columns on clients, services, appointments, reviews, and invoices
 - Foreign keys that block appointments, reviews, or invoices pointing to records that do not exist
@@ -26,6 +30,7 @@ UUID columns on clients, services, appointments, reviews, and invoices
 - Column-level privileges so staff only see the client and employee fields they need
 
 Database Entities:
+-
 - departments: salon departments (department_id, department_name)
 - jobs: job titles and salary ranges (job_id, job_title, min_salary, max_salary)
 - employees: staff details, job, department, salary, and status
@@ -36,11 +41,13 @@ Database Entities:
 - invoices: amount, payment method, and payment status for an appointment
 
 Technologies Used:
+-
 - MariaDB (version 10.7 or newer)
 - SQL
 - DBeaver
 
 SQL Operations Implemented:
+-
 - DDL: DROP DATABASE, CREATE DATABASE, CREATE SEQUENCE, CREATE TABLE
 - Constraints: PRIMARY KEY, FOREIGN KEY, UNIQUE, NOT NULL, DEFAULT
 - DML: INSERT INTO ... VALUES (with subqueries to look up foreign keys)
@@ -52,7 +59,7 @@ SQL Operations Implemented:
 - User management: CREATE USER, GRANT (table-level and column-level)
 
 How to Run:
-
+-
 - Requirements: MariaDB 10.7 or newer, and a root (admin) account
 - Run the files in this order:
     - create-queries.sql: builds the salon database, sequences, tables, user accounts, and privileges
