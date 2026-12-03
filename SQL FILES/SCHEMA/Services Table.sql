@@ -1,5 +1,5 @@
 CREATE TABLE services (
-    service_id INT AUTO_INCREMENT PRIMARY KEY,
+    service_id UUID PRIMARY KEY DEFAULT UUID_v7(),
     service_name VARCHAR(50) NOT NULL,
     category VARCHAR(50) NOT NULL,
     duration_minutes INT NOT NULL,
