@@ -1,6 +1,8 @@
+CREATE SEQUENCE inv_seq START WITH 900000 INCREMENT BY 10;
 CREATE TABLE invoices (
-    invoice_id UUID PRIMARY KEY DEFAULT UUID_v7(),
-    appointment_id UUID NOT NULL UNIQUE,
+    invoice_id VARCHAR(15) PRIMARY KEY DEFAULT (CONCAT('INV', '-', (NEXT VALUE FOR inv_seq))),
+    invoice_uuid UUID DEFAULT UUID_v7(),
+    appointment_id NOT NULL UNIQUE,
     total_amount DECIMAL(8,2) NOT NULL,
     payment_method VARCHAR(20) NOT NULL,
     payment_status VARCHAR(20) NOT NULL,
