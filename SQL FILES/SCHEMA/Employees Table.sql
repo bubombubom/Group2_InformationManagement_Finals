@@ -3,7 +3,7 @@ CREATE TABLE employees (
     employee_id VARCHAR(15) PRIMARY KEY DEFAULT (CONCAT('EMP', '-', (NEXT VALUE FOR emp_seq))),
     first_name VARCHAR(50) NOT NULL,
     last_name VARCHAR(50) NOT NULL,
-    job_id VARCHAR(10) NOT NULL,
+    job_id VARCHAR(15) NOT NULL,
     department_id VARCHAR(10) NOT NULL,
     phone_number VARCHAR(15) NOT NULL UNIQUE,
     email VARCHAR(100) NOT NULL UNIQUE,
