@@ -51,11 +51,12 @@ SQL Operations Implemented:
 - DDL: DROP DATABASE, CREATE DATABASE, CREATE SEQUENCE, CREATE TABLE
 - Constraints: PRIMARY KEY, FOREIGN KEY, UNIQUE, NOT NULL, DEFAULT
 - DML: INSERT INTO ... VALUES (with subqueries to look up foreign keys)
-- SELECT with WHERE, ORDER BY, LIKE, BETWEEN, IN, IS NULL, DISTINCT, LIMIT
+- SELECT with WHERE, ORDER BY, and column aliases (AS)
 - JOINs across multiple tables
-- Aggregate functions: COUNT, SUM, AVG, MIN, MAX with GROUP BY and HAVING
-- Subqueries: single-row, IN, EXISTS / NOT EXISTS
-- Set operators: UNION, UNION ALL, INTERSECT, EXCEPT
+- Aggregate functions: COUNT, SUM, AVG with GROUP BY
+- Functions: CONCAT, ROUND
+- Subqueries: single-row subquery, IN, NOT EXISTS
+- Set operators: UNION, EXCEPT
 - User management: CREATE USER, GRANT (table-level and column-level)
 
 How to Run:
