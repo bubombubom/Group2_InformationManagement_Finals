@@ -1,5 +1,5 @@
 CREATE TABLE reviews (
-  review_id INT AUTO_INCREMENT PRIMARY KEY,
+  review_id UUID PRIMARY KEY DEFAULT UUID_v7(),
   appointment_id INT NOT NULL UNIQUE,
   rating INT NOT NULL,
   comment VARCHAR(255),
