@@ -1,7 +1,0 @@
-CREATE SEQUENCE dep_seq START WITH 200000 INCREMENT BY 10;
-CREATE TABLE departments (
-department_id VARCHAR(15) PRIMARY KEY DEFAULT (CONCAT('DEP', '-', (NEXT VALUE FOR dep_seq))),
-department_name VARCHAR(40) NOT NULL UNIQUE
-);
-
-
