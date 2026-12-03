@@ -9,7 +9,7 @@ CREATE TABLE employees (
     email VARCHAR(100) NOT NULL UNIQUE,
     hire_date DATE NOT NULL,
     salary DECIMAL(10,2) NOT NULL,
-    employee_status VARCHAR(50) NOT NULL
+    employee_status VARCHAR(50) NOT NULL,
     CONSTRAINT fk_employees_jobs FOREIGN KEY (job_id) REFERENCES jobs(job_id),
     CONSTRAINT fk_employees_departments FOREIGN KEY (department_id) REFERENCES departments(department_id)
 );
