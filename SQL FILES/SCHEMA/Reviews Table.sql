@@ -1,6 +1,6 @@
 CREATE TABLE reviews (
   review_id UUID PRIMARY KEY DEFAULT UUID_v7(),
-  appointment_id INT NOT NULL UNIQUE,
+  appointment_id UUID NOT NULL UNIQUE,
   rating INT NOT NULL,
   comment VARCHAR(255),
   review_date DATE NOT NULL DEFAULT (CURDATE()),
