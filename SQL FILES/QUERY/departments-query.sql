@@ -3,7 +3,7 @@ VALUES
 ('Management & Operations'),
 ('Salon Services'),
 ('Front Desk & Client Experience'),
-('Finance & Administration');
+('Finance');
 
 /*Select Every Department*/
 SELECT * FROM departments
