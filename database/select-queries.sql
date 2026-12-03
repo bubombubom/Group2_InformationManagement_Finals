@@ -1,3 +1,5 @@
+USE salon;
+
 /*Selects services under a certain price*/
 SELECT service_name, category, duration_minutes, base_price
 FROM services

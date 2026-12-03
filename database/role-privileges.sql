@@ -1,3 +1,5 @@
+USE salon;
+
 CREATE USER IF NOT EXISTS 'manager'@'localhost' IDENTIFIED BY 'managerpassword';
 GRANT ALL PRIVILEGES ON salon.* TO 'manager'@'localhost';
 
