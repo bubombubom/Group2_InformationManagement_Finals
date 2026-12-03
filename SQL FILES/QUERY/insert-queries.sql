@@ -1,3 +1,5 @@
+USE salon;
+
 INSERT INTO departments (department_name)
 VALUES
 ('Management & Operations'),
