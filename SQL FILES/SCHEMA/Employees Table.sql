@@ -4,7 +4,7 @@ CREATE TABLE employees (
     first_name VARCHAR(50) NOT NULL,
     last_name VARCHAR(50) NOT NULL,
     job_id VARCHAR(15) NOT NULL,
-    department_id VARCHAR(10) NOT NULL,
+    department_id VARCHAR(15) NOT NULL,
     phone_number VARCHAR(15) NOT NULL UNIQUE,
     email VARCHAR(100) NOT NULL UNIQUE,
     hire_date DATE NOT NULL,

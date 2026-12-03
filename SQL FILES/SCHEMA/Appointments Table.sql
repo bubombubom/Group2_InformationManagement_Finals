@@ -1,7 +1,7 @@
 CREATE SEQUENCE apt_seq START WITH 600000 INCREMENT BY 10;
 CREATE TABLE appointments (
-    appointment_id VARCHAR(15) PRIMARY KEY DEFAULT (CONCAT('APT', '-', (NEXT VALUE FOR apt_seq)));
-    appointment_uuid UUID DEFAULT UUID_v7(),
+    appointment_id VARCHAR(15) PRIMARY KEY DEFAULT (CONCAT('APT', '-', (NEXT VALUE FOR apt_seq))),
+    appointment_uuid UUID NOT NULL UNIQUE DEFAULT UUID_v7(),
     client_id VARCHAR(15) NOT NULL,
     employee_id VARCHAR(15) NOT NULL,
     service_id VARCHAR(15) NOT NULL,
